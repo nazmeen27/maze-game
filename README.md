@@ -1,6 +1,6 @@
 # Maze: Shadow Runner
 
-A top-down maze game in Python, made with Processing for my Intro to Computer Science course. You explore three dark mazes with a torch, find levers to open doors, and try to escape as fast as you can.
+A top-down maze game in Python, made with Processing for my Intro to Computer Science course. I built it with my project partner, Jackson Wang. You explore three dark mazes with a torch, find levers to open doors, and try to escape as fast as you can.
 
 ![Exploring level 2 with the flashlight on](screenshots/gameplay.png)
 
@@ -33,5 +33,7 @@ The folder must stay named `maze_game`, because Processing needs it to match the
 Each maze is a grid of 0s (paths) and 1s (walls). The code is split into classes for the levels, doors, levers, player, torch and overall game.
 
 ## Credits
+
+Made together with Jackson Wang.
 
 The original class version used Minecraft-style graphics. For this public version, the graphics were replaced with new ones generated with an AI assistant (Claude). The sound effects are from a free online source recommended in class. The font is [Pixelify Sans](https://github.com/eifetx/Pixelify-Sans), used under the SIL Open Font License.
